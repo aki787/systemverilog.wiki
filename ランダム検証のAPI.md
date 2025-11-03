@@ -51,7 +51,6 @@ end
 <li>制約は SAT ソルバで解決されるため、<strong>複雑な条件も記述可能</strong></li>
 </ul>
 <hr>
-<p>さらに、<strong>ランダム化されたトランザクション生成（UVMとの連携）</strong>や、<strong>分布制御の実例</strong>なども紹介できます。どの方向に掘り下げましょう？</p>
 </body></html>
 
 
