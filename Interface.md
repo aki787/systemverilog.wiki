@@ -67,36 +67,4 @@ uvm_config_db#(仮想 my_if)::set(null、"*"、"vif"、intf);
 <li><strong>型不一致</strong> → <code>virtual my_if</code> と <code>my_if</code> の違いに注意</li>
 <li><strong>セキュリティ指定ミス</strong> → <code>uvm_config_db::get()</code> のパスが間違っていると取得できない</li>
 </ul>
-<時間>
-<p>必要であれば、<code>仮想インターフェイス</code>を使ってみたや監視の具体的な実装例も紹介できますよ！どの部分を深掘りしましょうか？</p>
-</body></html>
-[コンテンツにスキップ](https://github.com/aki787/systemverilog/issues/1#start-of-content)
-ナビゲーションメニュー
-[aki787](https://github.com/aki787)
-[systemverilog](https://github.com/aki787/systemverilog)
 
-/検索するには入力してください
-[コード](https://github.com/aki787/systemverilog)
-問題
-1
-[プルリクエスト](https://github.com/aki787/systemverilog/pulls)
-[アクション](https://github.com/aki787/systemverilog/actions)
-[プロジェクト](https://github.com/aki787/systemverilog/projects)
-[ウィキ](https://github.com/aki787/systemverilog/wiki)
-[安全](https://github.com/aki787/systemverilog/security)
-[洞察](https://github.com/aki787/systemverilog/pulse)
-[設定](https://github.com/aki787/systemverilog/settings)
-UVM ＃1
-開ける
-@[aki787](https://github.com/aki787)
-説明
-aki787
-開いた[一昨日](https://github.com/aki787/systemverilog/issues/1#issue-3577183152)· [aki787](https://github.com/aki787)によって編集されました
-所有者
-UVMインターフェース
-
-🧠なぜ仮想インターフェイスが必要ですか?
-UVMはクラスベースで動作するが、DUTはモジュールベース
-クラスから直接ポートにアクセスできないため、インターフェースを仮想的に参照する手段が必要
-virtual interfaceこれにより、DUTの信号にアクセス可能
-🧩基本的な構成と書き込み
